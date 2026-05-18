@@ -34,7 +34,7 @@ function UploadZone() {
       const formData = new FormData();
       formData.append('image', imageFile);
 
-      const res = await fetch('https://bg-remover-nek0.onrender.com', {
+      const res = await fetch('http://localhost:5000/remove-bg', {
         method: 'POST',
         body: formData,
       });
